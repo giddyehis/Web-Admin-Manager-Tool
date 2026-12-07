@@ -1,0 +1,13 @@
+{
+    "name": "admin-manager/control-panel",
+    "description": "Self-hosted hosting and VPS administration panel",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "phpmailer/phpmailer": "^6.9",
+        "phpseclib/phpseclib": "^3.0"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
